@@ -35,7 +35,7 @@ export function Hero() {
           </h1>
 
           <p className="animate-rise-delay-2 mt-5 max-w-xl text-lg leading-relaxed text-muted sm:text-xl">
-            Cloud and systems engineer supporting production OpenStack and GPU
+            Cloud and systems engineer operating production OpenStack and GPU
             infrastructure — building reliable ops tooling and full-stack
             software from Bengaluru.
           </p>

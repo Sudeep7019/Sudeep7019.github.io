@@ -14,11 +14,11 @@ export const profile = {
     'UI / Frontend & Software Engineer (SDE)',
   ],
   summary:
-    'Associate Cloud Engineer experienced in supporting production OpenStack cloud infrastructure and an NVIDIA H100 HGX GPU fleet on HPE servers. Hands-on with PRE/SRE operations, Nova and Cinder troubleshooting, VM migration, GPU node health operations, Kubernetes node setup (RKE2, KKS), Docker, Ceph block storage, AWS fundamentals, and Linux. Also builds full-stack and UI tools in TypeScript, Node.js, and Python.',
+    'Associate Cloud Engineer experienced in operating production OpenStack cloud infrastructure and an NVIDIA H100 HGX GPU fleet on HPE servers. Hands-on with PRE/SRE operations, Nova and Cinder troubleshooting, VM migration, GPU node health operations, Kubernetes node setup (RKE2, KKS), Docker, Ceph block storage, AWS fundamentals, and Linux. Also builds full-stack and UI tools in TypeScript, Node.js, and Python.',
   experience: [
     {
       company: 'Krutrim SI Designs (Ola Krutrim)',
-      title: 'Associate Cloud Engineer, Krutrim Cloud Support',
+      title: 'Associate Cloud Engineer',
       period: 'Mar 2026 – Dec 2026',
       location: 'Bengaluru, India',
       bullets: [
@@ -27,8 +27,8 @@ export const profile = {
         'Operated the NVIDIA H100 HGX GPU fleet on HPE servers, running health, driver, and firmware checks with nvidia-smi.',
         'Triaged GPU hardware faults and coordinated with vendors on diagnostics and replacement until nodes returned to service.',
         'Set up and managed Kubernetes nodes and clusters (RKE2, KKS managed clusters) along with Docker container environments and Ceph block storage.',
-        'Owned L1 support and incident tickets (Jira/KCIM) end to end: triage, root cause analysis, L2/L3 escalation, and SLA-driven customer communication.',
-        'Built UI improvements for the Krutrim Cloud Console and designed alerting/monitoring workflows integrating Slack and Grafana.',
+        'Owned production incident triage (Jira/KCIM) end to end: root cause analysis, escalation, and SLA-driven resolution.',
+        'Built UI improvements for the Krutrim Cloud Console to streamline customer cloud workflows, and designed alerting/monitoring with Slack and Grafana.',
       ],
     },
   ],
@@ -46,7 +46,7 @@ export const profile = {
       ],
       categories: ['Full-stack', 'Systems'],
       description:
-        'Personal Alexa-style voice assistant connecting a macOS laptop agent with an Android & iOS companion app. Supports wake-word detection, local speech-to-text, OpenAI-compatible LLM tool calling, rolling conversation memory, and a whitelisted confirmation flow for system actions.',
+        'Personal Alexa-style voice assistant connecting a macOS laptop agent with an Android & iOS companion app. Includes wake-word detection, local speech-to-text, OpenAI-compatible LLM tool calling, rolling conversation memory, and a whitelisted confirmation flow for system actions.',
     },
     {
       name: 'Slack Critical Alert Forwarder',

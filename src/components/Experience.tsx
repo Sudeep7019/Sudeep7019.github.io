@@ -15,7 +15,7 @@ export function Experience() {
           className="font-display mt-3 max-w-xl text-3xl tracking-tight sm:text-4xl"
           style={{ fontWeight: 700 }}
         >
-          Hands-on cloud support and infrastructure operations.
+          Hands-on cloud engineering and infrastructure operations.
         </h2>
 
         <ol className="mt-14 space-y-12">
