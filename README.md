@@ -1,6 +1,6 @@
-# SudeepOS — Portfolio
+# Sudeep K P — Portfolio
 
-Interactive desktop-OS style personal portfolio for Sudeep K P (Associate Cloud Engineer).
+Modern full-screen personal portfolio for Sudeep K P, Associate Cloud Engineer.
 
 ## Stack
 
@@ -23,4 +23,4 @@ npm run build
 npm run preview
 ```
 
-Configured with `base: './'` for GitHub Pages / static hosting.
+Configured with `base: './'` for static hosting / GitHub Pages.
