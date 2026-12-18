@@ -6,9 +6,7 @@ function getInitialTheme(): Theme {
   if (typeof window === 'undefined') return 'dark'
   const stored = localStorage.getItem('theme')
   if (stored === 'light' || stored === 'dark') return stored
-  return window.matchMedia('(prefers-color-scheme: dark)').matches
-    ? 'dark'
-    : 'light'
+  return 'dark'
 }
 
 export function useTheme() {
@@ -17,6 +15,7 @@ export function useTheme() {
   useEffect(() => {
     const root = document.documentElement
     root.classList.toggle('dark', theme === 'dark')
+    root.classList.toggle('light', theme === 'light')
     localStorage.setItem('theme', theme)
   }, [theme])
 

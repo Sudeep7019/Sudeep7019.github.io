@@ -1,12 +1,13 @@
-# Sudeep K P — Portfolio
+# SudeepOS — Portfolio
 
-Personal portfolio site for Sudeep K P, Cloud / SRE / DevOps & Software Engineer based in Bengaluru.
+Interactive desktop-OS style personal portfolio for Sudeep K P (Associate Cloud Engineer).
 
 ## Stack
 
-- React + TypeScript
-- Vite
+- React + TypeScript + Vite
 - Tailwind CSS v4
+- Framer Motion
+- Lucide React
 
 ## Develop
 
@@ -21,3 +22,5 @@ npm run dev
 npm run build
 npm run preview
 ```
+
+Configured with `base: './'` for GitHub Pages / static hosting.
