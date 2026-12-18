@@ -1,3 +1,23 @@
-# New repo
+# Sudeep K P — Portfolio
 
-This repo was created by a Cursor cloud agent.
+Personal portfolio site for Sudeep K P, Cloud / SRE / DevOps & Software Engineer based in Bengaluru.
+
+## Stack
+
+- React + TypeScript
+- Vite
+- Tailwind CSS v4
+
+## Develop
+
+```bash
+npm install
+npm run dev
+```
+
+## Build
+
+```bash
+npm run build
+npm run preview
+```

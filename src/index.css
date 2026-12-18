@@ -1,0 +1,190 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: 'Syne', ui-sans-serif, system-ui, sans-serif;
+  --font-sans: 'Source Sans 3', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+
+  --color-ink: #0b1220;
+  --color-ink-soft: #121a2b;
+  --color-slate: #1a2438;
+  --color-mist: #e8eef6;
+  --color-fog: #f4f7fb;
+  --color-steel: #5b6b86;
+  --color-teal: #1f9e90;
+  --color-teal-bright: #3dd6c6;
+  --color-amber: #d4a017;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply m-0 min-h-screen font-sans antialiased;
+    background: var(--page-bg);
+    color: var(--page-fg);
+    transition:
+      background-color 0.35s ease,
+      color 0.35s ease;
+  }
+
+  :root {
+    --page-bg: #f4f7fb;
+    --page-fg: #0b1220;
+    --surface: rgba(255, 255, 255, 0.72);
+    --surface-solid: #ffffff;
+    --border: rgba(26, 36, 56, 0.12);
+    --muted: #5b6b86;
+    --accent: #1f9e90;
+    --accent-soft: rgba(31, 158, 144, 0.12);
+    --hero-glow: rgba(31, 158, 144, 0.18);
+    --grid-line: rgba(26, 36, 56, 0.06);
+    --nav-bg: rgba(244, 247, 251, 0.82);
+  }
+
+  .dark {
+    --page-bg: #0b1220;
+    --page-fg: #e8eef6;
+    --surface: rgba(18, 26, 43, 0.78);
+    --surface-solid: #121a2b;
+    --border: rgba(232, 238, 246, 0.1);
+    --muted: #9aabbf;
+    --accent: #3dd6c6;
+    --accent-soft: rgba(61, 214, 198, 0.14);
+    --hero-glow: rgba(61, 214, 198, 0.16);
+    --grid-line: rgba(232, 238, 246, 0.05);
+    --nav-bg: rgba(11, 18, 32, 0.86);
+  }
+
+  ::selection {
+    background: var(--accent-soft);
+    color: var(--page-fg);
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+
+  .text-muted {
+    color: var(--muted);
+  }
+
+  .bg-surface {
+    background: var(--surface);
+  }
+
+  .bg-surface-solid {
+    background: var(--surface-solid);
+  }
+
+  .border-theme {
+    border-color: var(--border);
+  }
+
+  .text-accent {
+    color: var(--accent);
+  }
+
+  .bg-accent {
+    background: var(--accent);
+  }
+
+  .bg-accent-soft {
+    background: var(--accent-soft);
+  }
+
+  .ring-accent {
+    --tw-ring-color: var(--accent);
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse-soft {
+  0%,
+  100% {
+    opacity: 0.55;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes draw-line {
+  from {
+    stroke-dashoffset: 240;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes drift {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -10px, 0);
+  }
+}
+
+.animate-rise {
+  animation: rise 0.7s ease both;
+}
+
+.animate-rise-delay-1 {
+  animation: rise 0.7s ease 0.1s both;
+}
+
+.animate-rise-delay-2 {
+  animation: rise 0.7s ease 0.2s both;
+}
+
+.animate-rise-delay-3 {
+  animation: rise 0.7s ease 0.3s both;
+}
+
+.animate-pulse-soft {
+  animation: pulse-soft 2.4s ease-in-out infinite;
+}
+
+.animate-drift {
+  animation: drift 8s ease-in-out infinite;
+}
+
+.topology-path {
+  stroke-dasharray: 240;
+  animation: draw-line 2.4s ease forwards;
+}
+
+.hero-grid {
+  background-image:
+    linear-gradient(var(--grid-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse 75% 65% at 50% 35%, black 20%, transparent 75%);
+}
+
+.section-pad {
+  @apply px-5 sm:px-8 lg:px-12;
+}
